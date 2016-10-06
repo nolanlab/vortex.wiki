@@ -34,7 +34,7 @@
 ## **Clustering the Data**
 
  * Press the "New Clustering" button.  
-![](http://web.stanford.edu/~samusik/vortex/src/Run_clustering.PNG)
+![](http://web.stanford.edu/~samusik/vortex/src/Run%20clustering.PNG)
 
 Then, select the distance measure. Angular distance (arccosine of uncentered Pearson correlation) is fast and great for multidimensional data, but it assumes that the data is zero-centered, i.e. the negative values on every marker (feature variable) are distributed around zero. Euclidean distance doesn"t require this assumption, but takes longer to compute. Note: CyTOF data is typically zero-centered, while FACS data is often not, unless the mean of the negative population has been specifically subtracted from values on every channel. 
 Choose the clustering algorithm. X-shift is the recommended one 
