@@ -15,18 +15,18 @@
 On the first startup of VorteX, you have to specify the path where the data will be stored and the name of the database that will contain all the clustering data. 
 ![](http://web.stanford.edu/~samusik/vortex/src/DB.PNG)
 Click "Done". The message saying "Host successfully added" should appear.
-Data import
 
-Press the "New Dataset" button, then "Select Source Files". Navigate to the directory where your FCS and CSV files are stored and select one or multiple files.
+## **Data import**
+
+ * Press the "New Dataset" button, then "Select Source Files". Navigate to the directory where your FCS and CSV files are stored and select one or multiple files.
 ![](http://web.stanford.edu/~samusik/vortex/src/Dataset.PNG)
-Click on the color bars to toggle the color and define which parameters will be used for clustering (Feature variables - blue), which will be imported, but not used for clustering (Side variables - yellow) or skipped from import (gray)
+ * Click on the color bars to toggle the color and define which parameters will be used for clustering (Feature variables - blue), which will be imported, but not used for clustering (Side variables - yellow) or skipped from import (gray)
 ![](http://web.stanford.edu/~samusik/vortex/src/Select%20var.PNG)
-Select numerical transformation - asinh(x/5) is recommended for CyTOF and FACS data. Noise threshold is a way to remove low-level noise out of clustering variables. All values (raw, before numerical transformation) that are below the threshold will be set to zero. This improves the separation of clusters in multidimensional datasets because it increases the sparseness of expression vectors and thus alleviates the so-called "curse of dimensionality".
+ * Select numerical transformation - asinh(x/5) is recommended for CyTOF and FACS data. Noise threshold is a way to remove low-level noise out of clustering variables. All values (raw, before numerical transformation) that are below the threshold will be set to zero. This improves the separation of clusters in multidimensional datasets because it increases the sparseness of expression vectors and thus alleviates the so-called "curse of dimensionality".
 ![](http://web.stanford.edu/~samusik/vortex/src/Scaling.PNG)
 
- * Apply row filtering. 
-Euclidean noise filter removes any vectors where the sqrt of sum of squares of all feature variables fall below the specified threshold. This removes the "junk" measurements that don"t have any signal in any clustering channel.
-Limit the number of measurements that are taken from every file. This helps to keep the size of the dataset reasonable. The ballpark estimate of optimal dataset size is 500K for a two-core laptop, 1M for a quad-core laptop with 16GB of RAM, 2-3M for a 16-core workstation with 64GB RAM. 
+ * Apply row filtering. Euclidean noise filter removes any vectors where the sqrt of sum of squares of all feature variables fall below the specified threshold. This removes the "junk" measurements that don"t have any signal in any clustering channel.
+ * Limit the number of measurements that are taken from every file. This helps to keep the size of the dataset reasonable. The ballpark estimate of optimal dataset size is 500K for a two-core laptop, 1M for a quad-core laptop with 16GB of RAM, 2-3M for a 16-core workstation with 64GB RAM. 
 ![](http://web.stanford.edu/~samusik/vortex/src/Filtering.PNG)
 
  * Click "Finalize Import". The application may become unresponsive for a minute or two until the import is complete.
