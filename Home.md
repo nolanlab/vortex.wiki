@@ -12,9 +12,9 @@
 
 ## **Storage configuration**
 
-On the first startup of VorteX, you have to specify the path where the data will be stored and the name of the database that will contain all the clustering data. 
+ * On the first startup of VorteX, you have to specify the path where the data will be stored and the name of the database that will contain all the clustering data. 
 ![](http://web.stanford.edu/~samusik/vortex/src/DB.PNG)
-Click "Done". The message saying "Host successfully added" should appear.
+ * Click "Done". The message saying "Host successfully added" should appear.
 
 ## **Data import**
 
