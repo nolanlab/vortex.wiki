@@ -1,6 +1,9 @@
 ![VorteX](http://web.stanford.edu/~samusik/vortex/vortex.png)
 # **VorteX Clustering Environment**
 ***
+## **Overview**
+VorteX is a graphical tool for cluster analysis of multiparametric datasets in biology, especially single-cell data. It provides multithreaded implementation of several clustering algorithms, including [X-shift](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html), Hierarchical clustering, Mean-shift and K-medoids. Its main focus is ease-of-use and rich visualization of clustering results that are meant to empower exploratory data analysis in biology. Visualization tools include: plotting of cluster profiles, Biaxial scatterplots, 3D PCA, Minimum Spanning Trees (MST), Divisive Marker Trees (DMT), single cell Force Directed Layouts (scFDL) and ModulMap.
+
 ## **Installation and Usage**
 
  * Make sure you have Java 7 or 8 installed. Windows users often have Java 32-bit installed by default. Please remove it and make sure you have the latest 64-bit java installation. You can get it from here: http://www.java.com/en/download/manual.jsp
