@@ -48,15 +48,12 @@ Choose the clustering algorithm: [X-shift](http://www.nature.com/nmeth/journal/v
  * Specify the algorithm parameters. Typically the clustering in done in batches, whereby a series of clustering results are produced with varying free parameter values. For instance, setting K from 150 to 5 in 30 steps will make clustering run clustering with K=150, 145, ...., 10, 5. 
  * Press "Go". Clustering will start running and the progress notifications will be printed in real time into the console.  Once ready, the window will close and the clustering results will appear in the lower left pane.
  * Select all the cluster results that were produced from this clustering run. You can use Ctrl+A (Apple+A on Mac) to select all rows. Then right-click on any selected row and choose Validation->Find Elbow point for cluster number 
-
 ![](http://web.stanford.edu/~samusik/vortex/src/Select_elbow.png)
 
-A message will appear that indicates the K that corresponds to the optimal clustering. 
-
+ * A message will appear that indicates the K that corresponds to the optimal clustering. 
 ![](http://web.stanford.edu/~samusik/vortex/src/Elbow_result.PNG)
 
-Now, select the clustering with the corresponding K. The list of clusters will appear in the upper right pane. 
-
+ * Now, select the clustering with the corresponding K. The list of clusters will appear in the upper right pane. 
 ![](http://web.stanford.edu/~samusik/vortex/src/Cluster_browser_func.png)
 
  * Select all clusters in the list (Ctrl+A both on Windows or Mac). Right-click on any cluster and select Create Graph->Force-Directed Layout. 
