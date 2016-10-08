@@ -1,6 +1,8 @@
 ![VorteX](http://web.stanford.edu/~samusik/vortex/vortex.png)
 # **VorteX Clustering Environment**
-[Citation](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html)
+[Latest Release](https://github.com/nolanlab/vortex/releases)
+
+[Algorithm description and Citation](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html)
 ***
 ## **Overview**
 VorteX is a graphical tool for cluster analysis of multiparametric datasets in biology, especially single-cell data. It provides multithreaded implementations of clustering algorithms, including nonparametric density-based [X-shift](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html), Hierarchical clustering, Mean-shift and K-medoids. VorteX is designed to empower researchers' exploration of biological data by providing and easy-to-use environment for cluster analysis and rich visualization of clustering results. Visualization tools include plotting of cluster profiles, Biaxial scatterplots, 3D PCA, Minimum Spanning Trees (MST), Divisive Marker Trees (DMT), single cell Force-Directed Layouts (scFDL) and ModulMap.
