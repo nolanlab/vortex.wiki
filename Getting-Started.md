@@ -44,7 +44,7 @@ VorteX is a graphical tool for cluster analysis of multiparametric datasets in b
 ![](http://web.stanford.edu/~samusik/vortex/src/RunClustering.png)
 
 Then, select the distance measure. Angular distance (arccosine of uncentered Pearson correlation) is fast and great for multidimensional data, but it assumes that the data is zero-centered, i.e. the negative values on every marker (feature variable) are distributed around zero. Euclidean distance doesn't require this assumption but takes longer to compute. Note: CyTOF data is typically zero-centered, while FACS data is often not, unless the mean of the negative population has been specifically subtracted from values on every channel. 
-Choose the clustering algorithm. X-shift is the recommended one 
+Choose the clustering algorithm: [X-shift](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html) is the recommended default method.
  * Specify the algorithm parameters. Typically the clustering in done in batches, whereby a series of clustering results are produced with varying free parameter values. For instance, setting K from 150 to 5 in 30 steps will make clustering run clustering with K=150, 145, ...., 10, 5. 
  * Press "Go". Clustering will start running and the progress notifications will be printed in real time into the console.  Once ready, the window will close and the clustering results will appear in the lower left pane.
  * Select all the cluster results that were produced from this clustering run. You can use Ctrl+A (Apple+A on Mac) to select all rows. Then right-click on any selected row and choose Validation->Find Elbow point for cluster number 
