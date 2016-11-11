@@ -24,7 +24,7 @@ VorteX is a graphical tool for cluster analysis of multiparametric datasets in b
 
 ## **Data import**
 
- * Press the "New Dataset" button, then "Select Source Files". Navigate to the directory where your FCS and CSV files are stored and select one or multiple files.
+ * Press the "New Dataset" button, then "Select Source Files". Navigate to the directory where your FCS and CSV files are stored and select one or multiple files. If multiple files are selected, events from all files will be concatenated into one dataset, but the source file identity of each event will be preserved using a special Annotation object. You will be able to use this annotation during visualization and statistics table computation, enabling you to do overlay samples and compare multiple samples together
 ![](http://web.stanford.edu/~samusik/vortex/src/Dataset.PNG)
  * Click on the color bars to toggle the color and define which parameters will be used for clustering (Feature variables - blue), which will be imported, but not used for clustering (Side variables - yellow) or skipped from import (gray)
 ![](http://web.stanford.edu/~samusik/vortex/src/Select%20var.PNG)
