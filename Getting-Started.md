@@ -1,6 +1,6 @@
 ![VorteX](http://web.stanford.edu/~samusik/vortex/vortex.png)
 # **VorteX Clustering Environment**
-[Latest Release](https://github.com/nolanlab/vortex/releases)
+[Latest Release](https://github.com/nolanlab/vortex/releases/tag/18-Nov-2016)
 
 [Algorithm description and Citation](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html)
 ***
