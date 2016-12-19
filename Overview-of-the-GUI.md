@@ -1,1 +1,1 @@
-![](https://1.downloader.disk.yandex.ru/disk/f6306665b5f635355302da59243dfdf6cead8570e47a0deaefeff2ed3cfbd9cd/57f7682d/_k76cWhG1d7creqM91ODGc7VRMwCMu4RATjWLNqUcJxwd8PD_GGKSBbYLG9MTrUaCE76VUfCUdU0MDAjswEYnA%3D%3D?uid=0&filename=2016-10-06_22-06-43.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&fsize=166994&hid=0f7ffb533e21a69b73c47233ba03adc0&media_type=image&tknv=v2&etag=5549b2b6a0f3c4a413aaad3cead1e4e5)
+![](https://github.com/nolanlab/vortex/raw/master/Capture.PNG)
