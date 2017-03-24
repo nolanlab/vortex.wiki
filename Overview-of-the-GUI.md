@@ -1,1 +1,0 @@
-![](https://github.com/nolanlab/vortex/raw/master/Capture.PNG)
