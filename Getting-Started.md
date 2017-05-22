@@ -2,7 +2,7 @@
 # **VorteX Clustering Environment**
 **ATTENTION** if you are experiencing 'Serialization errors' while trying to run clustering, this is likely due to the latest Java update on Mac. A fix is to a) download the latest release (below) and b) to create a new blank database and re-import the data that you are trying to cluster into the fresh DB. Your old data is safe and you will still be able to access it, but unfortunately may not be able to create new clustering results in the old database (see [wiki/How-To](https://github.com/nolanlab/vortex/wiki/How-To)). 
 
-[Latest Release: Vortex 23-Mar-2017](https://github.com/nolanlab/vortex/releases/tag/23-Mar-2017)
+[Latest Release: Vortex 21-Apr-2017](https://github.com/nolanlab/vortex/releases/tag/21-Apr-2017)
 
 [Algorithm description and Citation](http://www.nature.com/nmeth/journal/v13/n6/full/nmeth.3863.html)
 ***
