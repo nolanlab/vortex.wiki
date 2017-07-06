@@ -3,6 +3,7 @@
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer1.png)
 2. Close VorteX
 3. Move the three files in the folder (.data, .properties, .script) onto a new folder on the other computer
+
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer2.png)
 
 4) Open VorteX on the new computer and open 'Configuration' (gear button)
