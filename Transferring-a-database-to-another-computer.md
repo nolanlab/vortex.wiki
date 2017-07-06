@@ -7,6 +7,7 @@
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer2.png)
 
 4) Open VorteX on the new computer and open 'Configuration' (gear button)
+
 5) Choose 'New host connection'
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer3.png)
 
@@ -14,5 +15,7 @@
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer4.png)
 
 6) After there appears a dialogue with a dropdown menu, choose your database from the menu and press 'OK'
+
 ![](https://github.com/nolanlab/vortex/blob/master/img/transfer5.png)
+
 7) Press 'Done'
