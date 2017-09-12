@@ -1,6 +1,6 @@
 ![VorteX](http://web.stanford.edu/~samusik/vortex/vortex.png)
 # **VorteX Clustering Environment**
-**ATTENTION** if you are experiencing 'Serialization errors' while trying to run clustering, this is likely due to the latest Java update on Mac. A fix is to a) download the latest release (below) and b) to create a new blank database and re-import the data that you are trying to cluster into the fresh DB. Your old data is safe and you will still be able to access it, but unfortunately may not be able to create new clustering results in the old database (see [wiki/How-To](https://github.com/nolanlab/vortex/wiki/How-To)). 
+**ATTENTION** if you are experiencing 'Serialization errors' while trying to run clustering, this is likely due to the latest Java update on Mac. A fix is to a) download the latest release (below) and b) to create a new blank database and re-import the data that you are trying to cluster into the fresh DB. Your old data is safe and you will still be able to access it, but unfortunately may not be able to create new clustering results in the old database (see [wiki/Managing-Database-Connections](https://github.com/nolanlab/vortex/wiki/Managing-Database-Connections)). 
 
 [Latest Release: Vortex 29-Jun-2017](https://github.com/nolanlab/vortex/releases/tag/29-Jun-2017)
 
@@ -14,7 +14,7 @@ VorteX is a graphical tool for cluster analysis of multiparametric datasets in b
  * Make sure you have Java 7 or 8 installed. Windows users often have Java 32-bit installed by default. Please remove it and make sure you have the latest 64-bit java installation. You can get it from here: http://www.java.com/en/download/manual.jsp
  * Check how much RAM does your computer have (Windows: Start->Computer->Right Click->Properties, Mac: Apple Button->About This Mac)
  * Download and unzip the latest VorteX: https://github.com/nolanlab/vortex/releases
- * Double-click on launch.jar (Windows), one of the launch_XXGB.command files (MacOX) or on any operating system from the command line by typing java -Xmx16G -cp "lib/*" vortex.gui2.frmMain
+ * Double-click on launch.jar (Windows), one of the launch_XXGB.command files (MacOS) or on any operating system from the command line by typing java -Xmx16G -cp "lib/*" vortex.gui2.frmMain
  * Ignore or override any security blocks/warnings
  
 
